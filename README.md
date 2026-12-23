@@ -54,6 +54,12 @@ One spoken turn: the glasses stream photo and audio while the button is held; th
 
 A working research prototype, run on real glasses with a real phone. Not a production service.
 
+## License
+
+The original project documentation in this repository is licensed under the [Apache License 2.0](LICENSE) to the extent the respective copyright holders have granted those rights and unless separately specified. Copyright and attribution notices must be preserved as required by the license; see [NOTICE](NOTICE).
+
+The linked software repositories have their own license and attribution notices. The independently maintained firmware repository, third-party content, external media, and trademarks are not relicensed by this notice.
+
 ---
 
 ## Tiếng Việt
@@ -63,3 +69,5 @@ A working research prototype, run on real glasses with a real phone. Not a produ
 Người dùng chỉ nghe: kính là tai và mắt, điện thoại là đôi tay. Mọi phản hồi đều là tiếng nói hoặc âm báo ngắn, không bao giờ bảo "hãy xem màn hình".
 
 Hệ thống gồm ba repo: [máy chủ giọng nói và thị giác](https://github.com/hohoangluan/seevia-voice-server), [nền tảng ứng dụng điện thoại (máy chủ lệnh và app Android)](https://github.com/hohoangluan/seevia-app-platform), và [firmware kính](https://github.com/pngochuong/your-eyes-esp32-firmware). Mô tả chi tiết từng phần nằm trong README của mỗi repo.
+
+**Giấy phép:** [Apache 2.0](LICENSE) áp dụng cho tài liệu gốc trong repo này; xem [NOTICE](NOTICE) để biết thông tin ghi nhận tác giả. Các repo thành phần và tài nguyên bên thứ ba có điều khoản riêng.
